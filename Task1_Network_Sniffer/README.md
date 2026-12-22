@@ -17,10 +17,10 @@ An application's data is wrapped in a TCP or UDP segment (ports), then an IP pac
 
 ## My analysis 
 | Test | Protocol | Ports / type | What I saw |
+|---|---|---|---|
 | ping | ICMP | type 8 and 0 | My laptop sent a request and 8.8.8.8 replied |
 | nslookup | UDP | port 53 | My laptop asked for the address of example.com |
 | HTTP request | TCP | port 80 | The request and page were readable, not encrypted |
-
 ## Screenshots
 ![Setup](setup.png)
 
